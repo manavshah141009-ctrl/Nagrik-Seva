@@ -1,0 +1,36 @@
+[
+  {
+    "id": "feed-init-1",
+    "issueId": "iss-1",
+    "issueTitle": "MG Road Pothole Cluster",
+    "category": "Roads & Sidewalks",
+    "urgency": "High",
+    "reportedBy": "Sneha Iyer",
+    "reportedAt": "2026-06-25T14:30:00.000Z",
+    "publishedAt": "2026-06-29T14:30:00.000Z",
+    "responsibleOfficer": "Shri Rajeev Mehta (Ward 4 Roads Lead)",
+    "officerHandle": "@RajMehtaWard4",
+    "stage": "Escalated & Publicly Published",
+    "content": "🚨 MUNICIPAL CITIZEN CHARTER SLA BREACH\n\nREF: #iss-1\nHAZARD: MG Road Pothole Cluster\nDEPARTMENT: Roads & Sidewalks\nRESPONSIBLE OFFICER: Shri Rajeev Mehta (@RajMehtaWard4)\n\nBREACH AUDIT:\nThis high-priority hazard has remained unmitigated for over 120 hours, bypassing the 72-hour SLA. Motorists are experiencing severe traffic hazards near the metro station.\n\nMETRICS & CITIZEN SIGNAL:\n- 47 validated resident signatures\n- Est. Regional Impact: 65% of daily commuters\n- Completed: 0/4 action plan milestones\n\nThis record serves as a formal public log of ward-level non-compliance.\n\n#MG_Road #CivicAccountability",
+    "likes": 142,
+    "reposts": 58,
+    "views": 4820
+  },
+  {
+    "id": "feed-init-2",
+    "issueId": "iss-2",
+    "issueTitle": "Karol Bagh Water Pipeline Burst",
+    "category": "Utilities & Water",
+    "urgency": "Critical",
+    "reportedBy": "Dinesh Chandra",
+    "reportedAt": "2026-06-28T09:15:00.000Z",
+    "publishedAt": "2026-06-29T10:15:00.000Z",
+    "responsibleOfficer": "Commissioner Ananya Shinde (Water Supply Division)",
+    "officerHandle": "@AShindeWaterBMC",
+    "stage": "Escalated & Publicly Published",
+    "content": "🚨 ADMINISTRATIVE EXPOSURE & WATER LOSS REPORT\n\nREF: #iss-2\nHAZARD: Karol Bagh Water Pipeline Burst\nDEPARTMENT: Water Supply Division\nLEAD OFFICER: Commissioner Ananya Shinde (@AShindeWaterBMC)\n\nBREACH AUDIT:\nHigh-pressure municipal pipeline water burst remains active for 48+ hours, breaching the 24-hour critical SLA. High resource wastage and market flooding detected.\n\nCIVIC ENGAGEMENT:\n- 28 resident validations\n- Estimated regional impact: 82%\n\nPublished automatically under the Smart City Grievance Redressal Rules.\n\n#WaterConservation #KarolBaghCivic",
+    "likes": 89,
+    "reposts": 34,
+    "views": 2105
+  }
+]

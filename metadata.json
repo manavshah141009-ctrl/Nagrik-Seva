@@ -1,0 +1,6 @@
+{
+  "name": "Nagrik Seva",
+  "description": "Indian Hyperlocal Civic Accountability & Grievance Redressal Portal. Report, validate, and track civic issues directly linked to Municipal Officers with AI-driven SLA escalations.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
